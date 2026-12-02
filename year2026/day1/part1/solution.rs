@@ -15,17 +15,19 @@ fn main() {
 
     for line in contents.lines() {
         let id = line.parse::<u32>().expect(&format!("Error while parsing line '{line}'"));  // Convert line string to u32 
-        // NOTE: also slower/unnecessary, you only need to convert the 3 you perform product() on
-        ids.entry(id).and_modify(|count| *count += 1).or_insert(1);  // Either creates new key or increments value
+        ids.entry(id).and_modify(|count| *count += 1).or_insert(1);  // Either creates new key:value or increments value
     }
 
-    let mut ids_vec: Vec<(&u32, &u32)> = ids.iter().collect();  // Convert HashMap to Vec
-    ids_vec.sort_by(|a, b| b.1.cmp(&a.1));  // Sort (by value) in ascending order
+    let mut sorted_ids: Vec<(&u32, &u32)> = ids.iter().collect();  // Convert HashMap to Vec
+    sorted_ids.sort_by(|a, b| b.1.cmp(&a.1));  // Sort (by value) in ascending order
 
-    let answer: u64 = ids_vec.iter().take(GET_COUNT).map(|(id, _count)| u64::from(**id)).product();  // Gets top 3 key:value pairs, multiplies the key(ids) to get the solution
-    // NOTE: Formatting?
+    let answer: u64 = sorted_ids
+        .iter()
+        .take(GET_COUNT)  // Gets first 3 key:value pairs
+        .map(|(id, _count)| u64::from(**id))  //  Gets first 3 keys (ids) and casts to u64 just in case
+        .product();  // Multiplies the keys (ids) to get the answer
 
     //println!("DEBUG: {:?}", ids);
-    //println!("DEBUG: {:?}", ids_vec);
-    println!("Answer: {}", answer);  // 33712536
+    //println!("DEBUG: {:?}", sorted_ids);
+    println!("Answer: {}", answer);
 }
