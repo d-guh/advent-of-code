@@ -1,4 +1,12 @@
 # Day 1: Dusty Shed, Part 1
+# Basic solution
+# Time complexity: O(n + u log u)
+# Space complexity: O(u)
+# Where n is the number of ids and u is the number of distinct ids
+
+# Notes: This is ok for this puzzle, the u log u is from sorting the ids dict.
+# Notes: A normal list could be a better approach here, especially with the small number/size of ids
+# Notes: Further optimizations could be made even within this solution, like not building the full sorted ids dict
 
 import math
 
