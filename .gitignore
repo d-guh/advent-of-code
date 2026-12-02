@@ -4,6 +4,7 @@
 # Linux
 *~
 ~*
+.~*
 .nfs*
 *.swp
 .fuse_hidden*
@@ -50,6 +51,8 @@ output/
 *.obj
 *.exe
 *.out
+*.bin
+*.elf
 *.app
 *.dll
 *.so
@@ -90,6 +93,7 @@ temp.*
 #*.zip
 #*.tar
 #*.tar.gz
+#*.gz
 #*.7z
 
 ########################
@@ -97,4 +101,10 @@ temp.*
 ########################
 # Project/language specific ignores here as needed
 # Rust
-#target/
+target/
+
+# Python
+__pycache__/
+venv/
+.venv/
+ENV/
