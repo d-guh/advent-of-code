@@ -100,9 +100,11 @@ temp.*
 # Custom
 ########################
 # Project/language specific ignores here as needed
-# Input files
+# Advent of Code
 .example
 .input
+.solution
+.answer
 
 # Rust
 target/

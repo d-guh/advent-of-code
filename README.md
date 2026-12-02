@@ -14,7 +14,7 @@ The input file(s) (if given) are stored as `.input`, and my solution(s) are stor
 3. Optimization: I may go back and optimize certain challenges if I deem my work too slow, or want a challenge. I will do my best to avoid damaging readability or convention**
 4. Comments: I may leave comments to aid understanding or show my thought process. It may even teach others, let me know if you found something helpful or if you thought my walls of text were too much.
 
-**I may hyper-optimize certain challenges, but these will be stored separately under `solution-optimized.*`. These are not intended to be readable and may do some questionable things. I may also make other variants under the convention `solution-variant.*`.
+**I may hyper-optimize certain challenges, but these will be stored separately under `solution-opt.*`. These are not intended to be readable and may do some questionable things. I may also make other variants under the convention `solution-variant.*`.
 
 ## AI Statement
 Absolutely no AI has been used for these challenges. I want to learn and have fun :)
