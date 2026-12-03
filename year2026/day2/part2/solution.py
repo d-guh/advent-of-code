@@ -1,8 +1,11 @@
 # Day 2: Fulminating Farmland, Part 2
 # Basic solution
-# Time complexity: O(?)
-# Space complexity: O(?)
+# Time complexity: O(n)
+# Space complexity: O(1)
 # Where n is the number of input waypoints.
+
+# Notes: A bit more is going on than part 1, but it still scales linearly
+# exact would be O(n * u) where n is input waypoints and u is types of waypoints, since we loop again for each type
 
 FILE_PATH = "../.input"
 START = 'r'
