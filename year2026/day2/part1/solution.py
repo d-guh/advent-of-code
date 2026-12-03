@@ -9,7 +9,7 @@ START = 'r'
 NUM_POS = 6
 
 # This is basically O(1), dict makes more sense if there are many types of waypoints
-def position(ch: char) -> int:
+def position(ch: str) -> int:
     match ch:  # These values are relative, 0-5 behaves the same as 1-6
         case 'r': return 0
         case 'o': return 1
