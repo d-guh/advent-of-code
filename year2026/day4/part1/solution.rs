@@ -31,7 +31,7 @@ fn min_instructions(barcode: &[u8]) -> usize {
                 //println!("DEBUG: Updated instructions: {} ({})", display, instructions.len());
             } else if *slot != ch {
                 //let display: String = instructions.iter().map(|&byte| byte as char).collect();  // DEBUG USE ONLY
-                //println!("DEBUG: Failed instructions: {} ({})", display, instructions.len());
+                //println!("DEBUG: Failed instructions : {} ({})", display, instructions.len());
                 works = false;
                 break;
             }
@@ -39,7 +39,7 @@ fn min_instructions(barcode: &[u8]) -> usize {
 
         if works {
             //let display: String = instructions.iter().map(|&byte| byte as char).collect();  // DEBUG USE ONLY
-            //println!("DEBUG: Found instructions: {} ({})", display, instructions.len());
+            //println!("DEBUG: Found instructions  : {} ({})", display, instructions.len());
             return k;
         }
     }
