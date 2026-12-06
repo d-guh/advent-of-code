@@ -1,11 +1,12 @@
 // Day 3: Foggy Forest, Part 1
 // Basic solution
-// Time complexity: O(n*u)
-// Space complexity: O(n*u)
+// Time complexity: O(n * u * min(n, u))
+// Space complexity: O(n * u)
 // Where n is the number of rows, and u is the number of columns
 
-// Notes: Since our input will be square, this is essentially n^2
+// Notes: Since our input will be square, this is essentially n^3
 // Notes: This solution is bad (optimization wise), I'm almost certain there's a mathematical solution (involving dot product?) that I can't recall at the moment
+// Notes: There's also a bunch of technical (non-logical/algorithm) optimizations like improving the reader, doing SIMD, binary array instead of char, etc.
 
 use std::fs;
 
